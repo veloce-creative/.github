@@ -2,39 +2,45 @@
 
 # Veloce Creative
 
-### Digital operations, brand systems, full-stack commerce, and AI-assisted creative workflows
+### Growth Systems for Businesses
 
-Built in Lagos, Nigeria for founders, consumer brands, and modern teams operating globally.
+AI-enabled digital growth company under **Crestora Ventures**, based in Lagos, Nigeria.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Veloce_Creative-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/veloce-creative/)
 [![Founder](https://img.shields.io/badge/Founder-@Damilary-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Damilary)
 
 </div>
 
-## What We Build
+## Who We Are
 
-Veloce Creative helps founder-led businesses turn scattered operations, content pipelines, and commerce storefronts into dependable, repeatable systems.
+Veloce Creative helps African founders and growing consumer brands turn inconsistent online activity into structured, repeatable brand, content, and digital-presence systems.
 
-- **Commerce & Storefront Engineering:** Full-stack Next.js, TypeScript, and hybrid WhatsApp + native checkout platforms engineered for high-trust consumer brands.
-- **AI-Assisted Creative & Content Systems:** Multi-reference product imagery pipelines, reusable brand playbooks, and structured weekly content workflows.
-- **Digital Operations & Internal Tooling:** Practical utilities for link tracking, API cost/policy governance, CRM integration, and access hygiene.
+Our initial validation wedge focuses on founder-led fashion, beauty, skincare, and jewelry brands across **Instagram, WhatsApp, TikTok, and Snapchat**. That focus is a starting wedge, not a permanent restriction.
 
-## Selected Open-Source & Flagship Work
+## 5-Level Growth Architecture
 
-| Project | Focus | Stack |
-| :--- | :--- | :--- |
-| **[Dopeboy](https://github.com/Damilary/dopeboy)** | Streetwear e-commerce storefront and digital commerce platform | Next.js 15, React 19, TypeScript, Tailwind CSS v4, SQLite |
-| **[Product Canvas AI](https://github.com/Damilary/product-canvas-ai-showcase)** | Multi-reference AI product-imagery generation and batch creative studio software | React, TypeScript, Node.js, Firebase, Gemini |
-| **[Niffy Strands](https://github.com/Damilary/niffy-strands-showcase)** | Luxury hair-commerce storefront, catalog sync, and hybrid checkout platform | Next.js 16.5, TypeScript, PostgreSQL, Drizzle |
-| **[API Guardian](https://github.com/Damilary/api-guardian)** | Local-first API policy enforcement, secret redaction, and cost-governance preflight CLI | TypeScript, Node.js |
-| **[Link Ingestor](https://github.com/Damilary/link-ingestor)** | FastAPI ingestion service and XSS-safe dashboard with URL deduplication and CSV export | Python, FastAPI, Docker |
-| **[Hospitality Content OS](https://github.com/Damilary/hospitality-content-os)** | 25-guide content operating system, SOPs, templates, and weekly pack generator for venues | Markdown, PowerShell, Apache-2.0 |
+```text
+Presence -> Conversion -> Growth -> Automation -> Enterprise
+```
+
+Current client offers remain grounded in **Level 1: Presence** until later capabilities are verified in delivery:
+
+- **Social Presence Setup:** Profile and public-presence audit, bio/links/highlight recommendations, ten custom launch-post designs and captions, a one-month content calendar, WhatsApp/Instagram launch copy, milestone approvals, QA, and organized handoff.
+- **Monthly Content Support:** Structured recurring production and publishing support built on the approved setup.
+
+## What We Deliver
+
+- Brand positioning and public-presence audits
+- Social presence setup across Instagram, WhatsApp, TikTok, and Snapchat
+- Launch content kits and monthly content production
+- Product presentation and editorial publishing
+- Practical web and AI-assisted growth workflows
 
 ## How We Work
 
-- **Clarity before scale:** Fix the underlying workflow before adding software or automation.
-- **Verified delivery:** Real tests, clean documentation, and explicit operational boundaries over demos.
-- **Built for real teams:** Software and content systems designed for how founders and operators actually work every day.
+- **Clarity before scale:** A clear offer, message, and content direction before disconnected posting.
+- **Credibility and usability:** Approved assets, captions, calendars, and handoff systems teams can actually use.
+- **Honest scope:** Clear boundaries, verified delivery capacity, and commercial outcomes framed around what systems support rather than inflated promises.
 
 ## Connect
 
