@@ -1,8 +1,6 @@
 <div align="center">
 
-# Veloce Creative
-
-### Growth Systems for Businesses
+![Veloce Creative — Growth Systems for Businesses](https://raw.githubusercontent.com/veloce-creative/.github/main/assets/veloce-creative-banner.jpg)
 
 AI-enabled digital growth company under **Crestora Ventures**, based in Lagos, Nigeria.
 
