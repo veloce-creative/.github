@@ -1,6 +1,6 @@
 <div align="center">
 
-![Veloce Creative — Growth Systems for Businesses](https://raw.githubusercontent.com/veloce-creative/.github/3753b406939bc18e00568bcb8a24ccfc67cfc2ff/assets/veloce-creative-banner.jpg)
+![Veloce Creative — Growth Systems for Businesses](https://raw.githubusercontent.com/veloce-creative/.github/b7c9fedfd54668f6812f92fefccbab5b2119e0b6/assets/veloce-creative-banner.jpg)
 
 AI-enabled digital growth company under **Crestora Ventures**, based in Lagos, Nigeria.
 
